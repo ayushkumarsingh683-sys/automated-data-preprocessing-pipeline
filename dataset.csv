@@ -1,0 +1,12 @@
+age,salary,gender,city
+25.0,50000.0,male,Delhi
+30.0,60000.0,female,Mumbai
+,55000.0,female,Delhi
+35.0,,male,Bangalore
+40.0,80000.0,male,Mumbai
+30.0,60000.0,female,Mumbai
+22.0,42000.0,male,Delhi
+,65000.0,female,Bangalore
+29.0,,male,Delhi
+31.0,72000.0,female,Mumbai
+25.0,50000.0,male,Delhi

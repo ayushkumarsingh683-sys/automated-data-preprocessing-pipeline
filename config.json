@@ -1,0 +1,7 @@
+{
+  "drop_columns": [],
+  "numerical_features": ["age", "salary"],
+  "categorical_features": ["gender", "city"],
+  "impute_strategy": "median",
+  "scaling_strategy": "standard"
+}
